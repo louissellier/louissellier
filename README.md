@@ -1,17 +1,11 @@
-Hi, I’m Louis 👋
+# Hi, I’m Louis 👋
 
-I’m a full-stack strategist working at the intersection of strategy, data, and systems.
+At [Palantir](https://www.palantir.com/), I built software on an ontology. That shaped how I work. I start with a question someone needs to answer, then make sure the system can show the facts behind the answer.
 
-I help organizations find clarity in complex, uncertain environments — combining applied machine learning, big data, and full-stack thinking to drive high-impact decisions.
+At [Hanover Park](https://www.hanoverpark.com/), I build software for investment teams. I enjoy designing interfaces that help people review evidence, compare scenarios, and see what they can do next.
 
-I work across product, analytics, and implementation — bridging insight and execution through tools that empower better judgment and strategic action.
+I build AI agents for work where getting it wrong matters. I want them to finish routine cases and leave a record people can check. When a decision needs human judgment, the interface should show what needs deciding and the evidence behind it.
 
-### Current Projects 🛠
+I also work on economic research at [FESDI](https://www.fesdi.org/). You can find more about my work on [my FESDI profile](https://www.fesdi.org/leadership/louis-sellier).
 
-- Data-driven decision platforms for financial institutions  
-- Machine learning models applied to real-world economic signals  
-- Visual tools for forecasting, planning, and scenario thinking  
-- Modular systems for strategic alignment and execution  
-- Experiments with AI, temporal data, and large-scale reasoning
-
-📬 Reach out: [eMail](mailto:louis@sellier.pro) or [LinkedIn](https://www.linkedin.com/in/louis-sellier/)
+[Email](mailto:louis@sellier.pro) · [LinkedIn](https://www.linkedin.com/in/louis-sellier/)
